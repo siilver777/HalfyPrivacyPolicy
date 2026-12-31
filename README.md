@@ -4,10 +4,10 @@
 
 ## Privacy Policy {#en}
 
-*Updated 29 December 2026*
+*Updated 30 December 2026*
 
-Halfy doesn't need an account, shows no ads and doesn't track you. It contains no analytics and
-no third-party services. I never ask who you are.
+Halfy doesn't need an account, shows no ads and doesn't track you. I never ask who you are. To
+improve the app, it only sends anonymous usage statistics and crash reports, described below.
 
 ### Your budgets
 
@@ -38,11 +38,28 @@ Halfy+ is a one-time purchase on the App Store. Apple handles the payment: Halfy
 payment details or your Apple Account. To know when your 30-day free trial ends, Halfy asks the
 App Store for the date you first downloaded the app, and learns whether Halfy+ is unlocked.
 
+### Usage statistics and crash reports
+
+To learn what works and fix what breaks, Halfy uses two services. Neither ever receives your
+budgets, your expenses, their names or amounts, or anything you type.
+
+- **TelemetryDeck**, a German company, receives anonymous usage events, such as "an expense was
+  added" or "a budget was shared", with technical details: the app and iOS versions, the device
+  model, the language and region. Your device is identified only by a random code from Apple,
+  scrambled (hashed) on your device before it's sent, so it can't be traced back to you.
+- **Sentry**, with its data kept in Germany, receives a report when the app crashes or runs
+  slowly: what the app was doing, the app and iOS versions and the device model. Halfy asks
+  Sentry not to collect your IP address or any personal details.
+
+Neither is used for advertising or to track you across other apps and websites, and nothing is
+sold.
+
 ### Deleting your data
 
 Deleting a budget in Halfy deletes its expenses with it. Deleting the app removes everything
 from your device. What Halfy keeps in iCloud can be deleted from your iCloud storage settings on
-your iPhone.
+your iPhone. Usage statistics and crash reports aren't linked to your identity, so there is
+nothing in them to find or delete for a given person.
 
 ### Contact
 
@@ -51,10 +68,11 @@ For any question about this policy, or any problem with the app, write to
 
 ## Politique de confidentialité {#fr}
 
-*Mise à jour le 29 décembre 2026*
+*Mise à jour le 30 décembre 2026*
 
-Halfy ne demande aucun compte, n’affiche aucune publicité et ne vous piste pas. L’app ne contient
-ni outil de mesure d’audience ni service tiers. Je ne vous demande jamais qui vous êtes.
+Halfy ne demande aucun compte, n’affiche aucune publicité et ne vous piste pas. Je ne vous
+demande jamais qui vous êtes. Pour améliorer l’app, elle envoie seulement des statistiques
+d’utilisation anonymes et des rapports de plantage, décrits plus bas.
 
 ### Vos budgets
 
@@ -88,11 +106,29 @@ moyens de paiement ni votre compte Apple. Pour savoir quand se termine votre ess
 30 jours, Halfy demande à l’App Store la date à laquelle vous avez téléchargé l’app pour la
 première fois, et apprend si Halfy+ est débloqué.
 
+### Statistiques d’utilisation et rapports de plantage
+
+Pour savoir ce qui marche et corriger ce qui casse, Halfy utilise deux services. Aucun des deux
+ne reçoit jamais vos budgets, vos dépenses, leurs noms ou leurs montants, ni ce que vous tapez.
+
+- **TelemetryDeck**, une entreprise allemande, reçoit des événements d’utilisation anonymes,
+  comme « une dépense a été ajoutée » ou « un budget a été partagé », avec des informations
+  techniques : les versions de l’app et d’iOS, le modèle d’appareil, la langue et la région.
+  Votre appareil n’est identifié que par un code aléatoire fourni par Apple, brouillé (haché) sur
+  votre appareil avant l’envoi : on ne peut pas remonter jusqu’à vous.
+- **Sentry**, dont les données sont gardées en Allemagne, reçoit un rapport quand l’app plante
+  ou ralentit : ce que l’app faisait, les versions de l’app et d’iOS, et le modèle d’appareil.
+  Halfy demande à Sentry de ne collecter ni votre adresse IP ni aucune donnée personnelle.
+
+Aucun des deux ne sert à la publicité ni à vous suivre dans d’autres apps et sites, et rien
+n’est vendu.
+
 ### Supprimer vos données
 
 Supprimer un budget dans Halfy supprime aussi ses dépenses. Supprimer l’app efface tout de votre
 appareil. Ce que Halfy garde dans iCloud peut être supprimé depuis les réglages de stockage
-iCloud de votre iPhone.
+iCloud de votre iPhone. Les statistiques d’utilisation et les rapports de plantage ne sont pas
+liés à votre identité : il n’y a rien à y retrouver ou à y supprimer pour une personne donnée.
 
 ### Contact
 
